@@ -1,5 +1,5 @@
 import time
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Any, Union
 from dataclasses import dataclass
 import sqlite3
 import json

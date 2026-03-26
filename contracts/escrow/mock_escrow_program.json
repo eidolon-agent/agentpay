@@ -1,0 +1,12 @@
+{
+  "programName": "escrow-mock",
+  "version": "1.0.0",
+  "network": "devnet",
+  "description": "Mock escrow program for AgentPay MPP testing",
+  "features": [
+    "deposit",
+    "withdraw",
+    "release"
+  ],
+  "testMode": true
+}

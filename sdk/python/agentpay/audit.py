@@ -1,7 +1,7 @@
 import sqlite3
 import json
-from typing import List, Dict, Optional
 from datetime import datetime
+from typing import Dict, List, Optional, Any
 
 class AuditLogger:
     """Full-text searchable audit log for all transactions."""
